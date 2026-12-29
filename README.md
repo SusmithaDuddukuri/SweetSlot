@@ -27,3 +27,11 @@ All data is synthetic; edits are stored in your browser only.
 - Demo customer: `customer@sweetslot.example` / `sweet123`
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
+
+### Add bakery customer feedback
+
+Collect customer feedback and track follow-up resolution.
+
+- Module: `feature-modules/sweetslot50/bakery-customer-feedback.js`
+- Export: `BakeryCustomerFeedback`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
