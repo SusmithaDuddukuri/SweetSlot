@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add cake customization builder
+
+Organize customer-selected cake decorations, messages, and design preferences.
+
+- Module: `feature-modules/sweetslot50/cake-customization-builder.js`
+- Export: `CakeCustomizationBuilder`
 ### Add cake message validator
 
 Validate custom cake messages against configurable length and content rules.
