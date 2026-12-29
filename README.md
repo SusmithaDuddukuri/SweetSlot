@@ -34,4 +34,10 @@ Track customer deposits, outstanding balances, and payment references.
 
 - Module: `feature-modules/sweetslot50/bakery-order-deposit-ledger.js`
 - Export: `BakeryOrderDepositLedger`
+### Add order payment reconciliation
+
+Compare order payment records with recorded transaction amounts.
+
+- Module: `feature-modules/sweetslot50/order-payment-reconciliation.js`
+- Export: `OrderPaymentReconciliation`
 - Includes record creation, lookup, updates, deletion, filtering, and summary operations.
