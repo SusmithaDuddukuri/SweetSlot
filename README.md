@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add baking temperature log
+
+Record baking temperatures, durations, and batch observations.
+
+- Module: `feature-modules/sweetslot50/baking-temperature-log.js`
+- Export: `BakingTemperatureLog`
 ### Add decoration work queue
 
 Manage cake decoration tasks and track their production progress.
