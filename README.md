@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add recipe cost calculator
+
+Calculate recipe costs using ingredient quantities and recorded unit prices.
+
+- Module: `feature-modules/sweetslot50/recipe-cost-calculator.js`
+- Export: `RecipeCostCalculator`
 ### Add recipe version history
 
 Track recipe revisions, ingredient changes, and version notes.
