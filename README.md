@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add cake photo reference library
+
+Maintain customer cake inspiration images and associated design notes.
+
+- Module: `feature-modules/sweetslot50/cake-photo-reference-library.js`
+- Export: `CakePhotoReferenceLibrary`
 ### Add cake occasion planner
 
 Organize cake orders by birthdays, weddings, anniversaries, and other occasions.
