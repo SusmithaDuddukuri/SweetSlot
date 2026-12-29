@@ -1,0 +1,29 @@
+# SweetSlot - Cake & Chocolate Booking Platform
+
+React 19 + TypeScript + Vite 8 + React Router 7. 54 connected modules across Bookings & Orders, Catalogue,
+Kitchen & Production, Customers & Marketing, Stores & Delivery and Finance. Each module has list / board /
+analytics / reports views, record detail with related records and notes, and validated forms. Extras: sales
+dashboard, delivery map, global search, cake quote builder (creates an order) and booking calendar.
+All data is synthetic; edits are stored in your browser only.
+
+## Run
+
+    npm install
+    npm run dev          # http://localhost:5173
+    npm run build        # typecheck + production bundle in dist/
+    npm test             # unit tests over every module
+    python3 tools/e2e_crawl.py   # optional browser crawl of every route (needs playwright + Chrome; run after build)
+
+## Layout
+
+- `src/core`, `src/pages`, `src/styles` - hand-written app shell, UI kit, repository, views, pages
+- `src/modules/<id>/` - generated per module: types, validators, formatters, filters, stats, cells, inputs, reports, tests, `data.json`
+- `tools/specs.py` defines the modules; `npm run regen` rebuilds them (`RG_RECORDS` sets records per module)
+
+
+## Storefront, sign in and admin
+
+- Customers browse `/#/shop`, add items to the cart, sign in and check out. Accounts, cart and orders live in the browser (demo only, no server).
+- Demo customer: `customer@sweetslot.example` / `sweet123`
+- Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
+- The admin sidebar is short; every other register is under "All modules".
