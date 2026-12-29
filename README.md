@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add bakery ingredient registry
+
+Maintain ingredient details, units, categories, and supplier references.
+
+- Module: `feature-modules/sweetslot50/bakery-ingredient-registry.js`
+- Export: `BakeryIngredientRegistry`
 ### Add ingredient allergen checker
 
 Identify allergens associated with bakery recipes and product ingredients.
