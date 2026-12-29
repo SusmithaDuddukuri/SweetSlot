@@ -34,6 +34,12 @@ Identify allergens associated with bakery recipes and product ingredients.
 
 - Module: `feature-modules/sweetslot50/ingredient-allergen-checker.js`
 - Export: `IngredientAllergenChecker`
+### Add recipe cost calculator
+
+Calculate recipe costs using ingredient quantities and recorded unit prices.
+
+- Module: `feature-modules/sweetslot50/recipe-cost-calculator.js`
+- Export: `RecipeCostCalculator`
 ### Add recipe version history
 
 Track recipe revisions, ingredient changes, and version notes.
