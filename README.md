@@ -34,4 +34,64 @@ Organize bakery production jobs by stage, priority, and completion status.
 
 - Module: `feature-modules/sweetslot50/bakery-production-board.js`
 - Export: `BakeryProductionBoard`
+### Add baking temperature log
+
+Record baking temperatures, durations, and batch observations.
+
+- Module: `feature-modules/sweetslot50/baking-temperature-log.js`
+- Export: `BakingTemperatureLog`
+### Add decoration work queue
+
+Manage cake decoration tasks and track their production progress.
+
+- Module: `feature-modules/sweetslot50/decoration-work-queue.js`
+- Export: `DecorationWorkQueue`
+### Add baker shift planner
+
+Schedule bakery staff shifts and record staff availability.
+
+- Module: `feature-modules/sweetslot50/baker-shift-planner.js`
+- Export: `BakerShiftPlanner`
+### Add ingredient expiry alerts
+
+Track ingredient expiry dates and manage configurable stock alerts.
+
+- Module: `feature-modules/sweetslot50/ingredient-expiry-alerts.js`
+- Export: `IngredientExpiryAlerts`
+### Add bakery stock reconciliation
+
+Compare recorded bakery inventory against physical stock counts.
+
+- Module: `feature-modules/sweetslot50/bakery-stock-reconciliation.js`
+- Export: `BakeryStockReconciliation`
+### Add bakery equipment maintenance
+
+Track bakery equipment servicing, maintenance dates, and outstanding issues.
+
+- Module: `feature-modules/sweetslot50/bakery-equipment-maintenance.js`
+- Export: `BakeryEquipmentMaintenance`
+### Add packaging size manager
+
+Maintain packaging sizes and compatibility with bakery products.
+
+- Module: `feature-modules/sweetslot50/packaging-size-manager.js`
+- Export: `PackagingSizeManager`
+### Add advance booking calendar
+
+Manage advance bakery bookings and reserved production dates.
+
+- Module: `feature-modules/sweetslot50/advance-booking-calendar.js`
+- Export: `AdvanceBookingCalendar`
+### Add bakery order deposit ledger
+
+Track customer deposits, outstanding balances, and payment references.
+
+- Module: `feature-modules/sweetslot50/bakery-order-deposit-ledger.js`
+- Export: `BakeryOrderDepositLedger`
+### Add order payment reconciliation
+
+Compare order payment records with recorded transaction amounts.
+
+- Module: `feature-modules/sweetslot50/order-payment-reconciliation.js`
+- Export: `OrderPaymentReconciliation`
 - Includes record creation, lookup, updates, deletion, filtering, and summary operations.
