@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add bakery equipment maintenance
+
+Track bakery equipment servicing, maintenance dates, and outstanding issues.
+
+- Module: `feature-modules/sweetslot50/bakery-equipment-maintenance.js`
+- Export: `BakeryEquipmentMaintenance`
 ### Add packaging size manager
 
 Maintain packaging sizes and compatibility with bakery products.
