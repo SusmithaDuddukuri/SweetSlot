@@ -27,3 +27,11 @@ All data is synthetic; edits are stored in your browser only.
 - Demo customer: `customer@sweetslot.example` / `sweet123`
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
+
+### Add advance booking calendar
+
+Manage advance bakery bookings and reserved production dates.
+
+- Module: `feature-modules/sweetslot50/advance-booking-calendar.js`
+- Export: `AdvanceBookingCalendar`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
