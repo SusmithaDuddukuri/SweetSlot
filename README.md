@@ -34,6 +34,12 @@ Configure cake layers, fillings, and their arrangement.
 
 - Module: `feature-modules/sweetslot50/cake-layer-configuration.js`
 - Export: `CakeLayerConfiguration`
+### Add cake flavour combinations
+
+Maintain compatible cake flavour combinations and customization options.
+
+- Module: `feature-modules/sweetslot50/cake-flavour-combinations.js`
+- Export: `CakeFlavourCombinations`
 ### Add cake customization builder
 
 Organize customer-selected cake decorations, messages, and design preferences.
