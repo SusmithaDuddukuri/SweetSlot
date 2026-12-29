@@ -34,6 +34,12 @@ Identify allergens associated with bakery recipes and product ingredients.
 
 - Module: `feature-modules/sweetslot50/ingredient-allergen-checker.js`
 - Export: `IngredientAllergenChecker`
+### Add recipe version history
+
+Track recipe revisions, ingredient changes, and version notes.
+
+- Module: `feature-modules/sweetslot50/recipe-version-history.js`
+- Export: `RecipeVersionHistory`
 ### Add baking batch scheduler
 
 Schedule baking batches using production dates and target quantities.
