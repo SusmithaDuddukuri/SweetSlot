@@ -34,4 +34,136 @@ Configure cake layers, fillings, and their arrangement.
 
 - Module: `feature-modules/sweetslot50/cake-layer-configuration.js`
 - Export: `CakeLayerConfiguration`
+### Add cake customization builder
+
+Organize customer-selected cake decorations, messages, and design preferences.
+
+- Module: `feature-modules/sweetslot50/cake-customization-builder.js`
+- Export: `CakeCustomizationBuilder`
+### Add cake message validator
+
+Validate custom cake messages against configurable length and content rules.
+
+- Module: `feature-modules/sweetslot50/cake-message-validator.js`
+- Export: `CakeMessageValidator`
+### Add cake photo reference library
+
+Maintain customer cake inspiration images and associated design notes.
+
+- Module: `feature-modules/sweetslot50/cake-photo-reference-library.js`
+- Export: `CakePhotoReferenceLibrary`
+### Add cake occasion planner
+
+Organize cake orders by birthdays, weddings, anniversaries, and other occasions.
+
+- Module: `feature-modules/sweetslot50/cake-occasion-planner.js`
+- Export: `CakeOccasionPlanner`
+### Add eggless product catalogue
+
+Maintain eggless bakery products and their availability information.
+
+- Module: `feature-modules/sweetslot50/eggless-product-catalogue.js`
+- Export: `EgglessProductCatalogue`
+### Add dietary requirement manager
+
+Track customer dietary requirements and product compatibility information.
+
+- Module: `feature-modules/sweetslot50/dietary-requirement-manager.js`
+- Export: `DietaryRequirementManager`
+### Add bakery ingredient registry
+
+Maintain ingredient details, units, categories, and supplier references.
+
+- Module: `feature-modules/sweetslot50/bakery-ingredient-registry.js`
+- Export: `BakeryIngredientRegistry`
+### Add ingredient allergen checker
+
+Identify allergens associated with bakery recipes and product ingredients.
+
+- Module: `feature-modules/sweetslot50/ingredient-allergen-checker.js`
+- Export: `IngredientAllergenChecker`
+### Add recipe cost calculator
+
+Calculate recipe costs using ingredient quantities and recorded unit prices.
+
+- Module: `feature-modules/sweetslot50/recipe-cost-calculator.js`
+- Export: `RecipeCostCalculator`
+### Add recipe version history
+
+Track recipe revisions, ingredient changes, and version notes.
+
+- Module: `feature-modules/sweetslot50/recipe-version-history.js`
+- Export: `RecipeVersionHistory`
+### Add baking batch scheduler
+
+Schedule baking batches using production dates and target quantities.
+
+- Module: `feature-modules/sweetslot50/baking-batch-scheduler.js`
+- Export: `BakingBatchScheduler`
+### Add bakery production board
+
+Organize bakery production jobs by stage, priority, and completion status.
+
+- Module: `feature-modules/sweetslot50/bakery-production-board.js`
+- Export: `BakeryProductionBoard`
+### Add baking temperature log
+
+Record baking temperatures, durations, and batch observations.
+
+- Module: `feature-modules/sweetslot50/baking-temperature-log.js`
+- Export: `BakingTemperatureLog`
+### Add decoration work queue
+
+Manage cake decoration tasks and track their production progress.
+
+- Module: `feature-modules/sweetslot50/decoration-work-queue.js`
+- Export: `DecorationWorkQueue`
+### Add baker shift planner
+
+Schedule bakery staff shifts and record staff availability.
+
+- Module: `feature-modules/sweetslot50/baker-shift-planner.js`
+- Export: `BakerShiftPlanner`
+### Add ingredient expiry alerts
+
+Track ingredient expiry dates and manage configurable stock alerts.
+
+- Module: `feature-modules/sweetslot50/ingredient-expiry-alerts.js`
+- Export: `IngredientExpiryAlerts`
+### Add bakery stock reconciliation
+
+Compare recorded bakery inventory against physical stock counts.
+
+- Module: `feature-modules/sweetslot50/bakery-stock-reconciliation.js`
+- Export: `BakeryStockReconciliation`
+### Add bakery equipment maintenance
+
+Track bakery equipment servicing, maintenance dates, and outstanding issues.
+
+- Module: `feature-modules/sweetslot50/bakery-equipment-maintenance.js`
+- Export: `BakeryEquipmentMaintenance`
+### Add packaging size manager
+
+Maintain packaging sizes and compatibility with bakery products.
+
+- Module: `feature-modules/sweetslot50/packaging-size-manager.js`
+- Export: `PackagingSizeManager`
+### Add advance booking calendar
+
+Manage advance bakery bookings and reserved production dates.
+
+- Module: `feature-modules/sweetslot50/advance-booking-calendar.js`
+- Export: `AdvanceBookingCalendar`
+### Add bakery order deposit ledger
+
+Track customer deposits, outstanding balances, and payment references.
+
+- Module: `feature-modules/sweetslot50/bakery-order-deposit-ledger.js`
+- Export: `BakeryOrderDepositLedger`
+### Add order payment reconciliation
+
+Compare order payment records with recorded transaction amounts.
+
+- Module: `feature-modules/sweetslot50/order-payment-reconciliation.js`
+- Export: `OrderPaymentReconciliation`
 - Includes record creation, lookup, updates, deletion, filtering, and summary operations.
