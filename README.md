@@ -34,6 +34,18 @@ Track ingredient expiry dates and manage configurable stock alerts.
 
 - Module: `feature-modules/sweetslot50/ingredient-expiry-alerts.js`
 - Export: `IngredientExpiryAlerts`
+### Add bakery stock reconciliation
+
+Compare recorded bakery inventory against physical stock counts.
+
+- Module: `feature-modules/sweetslot50/bakery-stock-reconciliation.js`
+- Export: `BakeryStockReconciliation`
+### Add bakery equipment maintenance
+
+Track bakery equipment servicing, maintenance dates, and outstanding issues.
+
+- Module: `feature-modules/sweetslot50/bakery-equipment-maintenance.js`
+- Export: `BakeryEquipmentMaintenance`
 ### Add packaging size manager
 
 Maintain packaging sizes and compatibility with bakery products.
