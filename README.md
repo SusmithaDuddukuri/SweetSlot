@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add bakery waste register
+
+Record discarded ingredients, damaged products, and production waste.
+
+- Module: `feature-modules/sweetslot50/bakery-waste-register.js`
+- Export: `BakeryWasteRegister`
 ### Add oven capacity planner
 
 Plan oven usage based on baking batches and available capacity.
