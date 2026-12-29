@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add order customization review
+
+Review custom cake specifications and track approval decisions.
+
+- Module: `feature-modules/sweetslot50/order-customization-review.js`
+- Export: `OrderCustomizationReview`
 ### Add cake box inventory
 
 Track cake box stock, sizes, usage, and replenishment requirements.
