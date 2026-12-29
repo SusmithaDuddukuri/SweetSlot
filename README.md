@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add cake layer configuration
+
+Configure cake layers, fillings, and their arrangement.
+
+- Module: `feature-modules/sweetslot50/cake-layer-configuration.js`
+- Export: `CakeLayerConfiguration`
 ### Add cake flavour combinations
 
 Maintain compatible cake flavour combinations and customization options.
