@@ -27,3 +27,11 @@ All data is synthetic; edits are stored in your browser only.
 - Demo customer: `customer@sweetslot.example` / `sweet123`
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
+
+### Add cake photo reference library
+
+Maintain customer cake inspiration images and associated design notes.
+
+- Module: `feature-modules/sweetslot50/cake-photo-reference-library.js`
+- Export: `CakePhotoReferenceLibrary`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
