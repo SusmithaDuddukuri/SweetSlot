@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add bakery stock reconciliation
+
+Compare recorded bakery inventory against physical stock counts.
+
+- Module: `feature-modules/sweetslot50/bakery-stock-reconciliation.js`
+- Export: `BakeryStockReconciliation`
 ### Add bakery equipment maintenance
 
 Track bakery equipment servicing, maintenance dates, and outstanding issues.
