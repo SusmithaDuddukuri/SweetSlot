@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add baking batch scheduler
+
+Schedule baking batches using production dates and target quantities.
+
+- Module: `feature-modules/sweetslot50/baking-batch-scheduler.js`
+- Export: `BakingBatchScheduler`
 ### Add bakery production board
 
 Organize bakery production jobs by stage, priority, and completion status.
