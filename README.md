@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add ingredient expiry alerts
+
+Track ingredient expiry dates and manage configurable stock alerts.
+
+- Module: `feature-modules/sweetslot50/ingredient-expiry-alerts.js`
+- Export: `IngredientExpiryAlerts`
 ### Add bakery stock reconciliation
 
 Compare recorded bakery inventory against physical stock counts.
