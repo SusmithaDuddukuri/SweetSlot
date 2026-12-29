@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add cake occasion planner
+
+Organize cake orders by birthdays, weddings, anniversaries, and other occasions.
+
+- Module: `feature-modules/sweetslot50/cake-occasion-planner.js`
+- Export: `CakeOccasionPlanner`
 ### Add eggless product catalogue
 
 Maintain eggless bakery products and their availability information.
