@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add bakery invoice manager
+
+Maintain customer invoices, line items, totals, and payment status.
+
+- Module: `feature-modules/sweetslot50/bakery-invoice-manager.js`
+- Export: `BakeryInvoiceManager`
 ### Add order customization review
 
 Review custom cake specifications and track approval decisions.
