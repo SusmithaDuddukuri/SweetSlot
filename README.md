@@ -28,6 +28,12 @@ All data is synthetic; edits are stored in your browser only.
 - Admin panel: `/#/admin` (sign in at `/#/admin/login`): `admin@sweetslot.example` / `admin123`
 - The admin sidebar is short; every other register is under "All modules".
 
+### Add order preparation timeline
+
+Track bakery order progress through preparation, baking, decoration, and packing.
+
+- Module: `feature-modules/sweetslot50/order-preparation-timeline.js`
+- Export: `OrderPreparationTimeline`
 ### Add bakery invoice manager
 
 Maintain customer invoices, line items, totals, and payment status.
