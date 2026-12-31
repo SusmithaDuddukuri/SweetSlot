@@ -1,0 +1,17 @@
+﻿{
+    "id":  "ingredient-wastage-register",
+    "name":  "Add ingredient wastage register",
+    "description":  "Record ingredient wastage with quantities and reasons.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
