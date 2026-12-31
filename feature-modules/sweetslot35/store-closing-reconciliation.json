@@ -1,0 +1,17 @@
+﻿{
+    "id":  "store-closing-reconciliation",
+    "name":  "Add store closing reconciliation",
+    "description":  "Record closing stock and daily operational reconciliation.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
