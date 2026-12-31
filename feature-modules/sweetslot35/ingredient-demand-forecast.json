@@ -1,0 +1,17 @@
+﻿{
+    "id":  "ingredient-demand-forecast",
+    "name":  "Add ingredient demand forecast",
+    "description":  "Estimate ingredient requirements from planned production and orders.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
