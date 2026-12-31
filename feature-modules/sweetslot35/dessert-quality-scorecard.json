@@ -1,0 +1,17 @@
+﻿{
+    "id":  "dessert-quality-scorecard",
+    "name":  "Add dessert quality scorecard",
+    "description":  "Capture structured quality assessments for finished desserts.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
