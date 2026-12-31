@@ -1,0 +1,17 @@
+﻿{
+    "id":  "dessert-subscription-planner",
+    "name":  "Add dessert subscription planner",
+    "description":  "Maintain recurring dessert subscription preferences and schedules.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
