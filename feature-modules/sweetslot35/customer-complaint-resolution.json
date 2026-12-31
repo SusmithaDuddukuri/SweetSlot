@@ -1,0 +1,17 @@
+﻿{
+    "id":  "customer-complaint-resolution",
+    "name":  "Add customer complaint resolution",
+    "description":  "Register customer complaints and track resolution activities.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
