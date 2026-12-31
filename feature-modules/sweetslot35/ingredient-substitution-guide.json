@@ -1,0 +1,17 @@
+﻿{
+    "id":  "ingredient-substitution-guide",
+    "name":  "Add ingredient substitution guide",
+    "description":  "Maintain approved ingredient alternatives and substitution guidance.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
