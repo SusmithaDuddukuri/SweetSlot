@@ -1,0 +1,17 @@
+﻿{
+    "id":  "recipe-production-yield",
+    "name":  "Add recipe production yield",
+    "description":  "Track expected and actual yields for dessert recipes.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
