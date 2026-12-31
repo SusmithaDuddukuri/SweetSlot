@@ -1,0 +1,17 @@
+﻿{
+    "id":  "customer-delivery-preferences",
+    "name":  "Add customer delivery preferences",
+    "description":  "Maintain delivery instructions and customer delivery preferences.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
