@@ -1,0 +1,17 @@
+﻿{
+    "id":  "custom-dessert-builder",
+    "name":  "Add custom dessert builder",
+    "description":  "Allow customers to configure dessert selections with product options and quantities.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
