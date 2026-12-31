@@ -1,0 +1,17 @@
+﻿{
+    "id":  "recipe-cost-calculator",
+    "name":  "Add recipe cost calculator",
+    "description":  "Estimate recipe costs using ingredient quantities and purchase prices.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
