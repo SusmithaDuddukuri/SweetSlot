@@ -1,0 +1,17 @@
+﻿{
+    "id":  "kitchen-maintenance-planner",
+    "name":  "Add kitchen maintenance planner",
+    "description":  "Schedule kitchen equipment servicing and maintenance activities.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
