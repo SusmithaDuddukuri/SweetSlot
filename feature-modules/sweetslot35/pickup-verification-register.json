@@ -1,0 +1,17 @@
+﻿{
+    "id":  "pickup-verification-register",
+    "name":  "Add pickup verification register",
+    "description":  "Track pickup verification details and collection status.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
