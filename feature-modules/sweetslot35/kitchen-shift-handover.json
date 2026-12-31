@@ -1,0 +1,17 @@
+﻿{
+    "id":  "kitchen-shift-handover",
+    "name":  "Add kitchen shift handover",
+    "description":  "Record pending kitchen activities and shift handover observations.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
