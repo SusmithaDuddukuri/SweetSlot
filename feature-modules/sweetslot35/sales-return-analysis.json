@@ -1,0 +1,17 @@
+﻿{
+    "id":  "sales-return-analysis",
+    "name":  "Add sales return analysis",
+    "description":  "Track returned products and analyze return reasons.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
