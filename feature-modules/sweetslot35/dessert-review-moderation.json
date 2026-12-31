@@ -1,0 +1,17 @@
+﻿{
+    "id":  "dessert-review-moderation",
+    "name":  "Add dessert review moderation",
+    "description":  "Organize customer reviews for moderation and follow-up.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
