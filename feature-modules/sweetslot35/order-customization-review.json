@@ -1,0 +1,17 @@
+﻿{
+    "id":  "order-customization-review",
+    "name":  "Add order customization review",
+    "description":  "Review customer customization requests before production begins.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
