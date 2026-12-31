@@ -1,0 +1,17 @@
+﻿{
+    "id":  "dessert-preorder-manager",
+    "name":  "Add dessert preorder manager",
+    "description":  "Manage advance orders and their required preparation dates.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
