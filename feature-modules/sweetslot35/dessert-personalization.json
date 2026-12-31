@@ -1,0 +1,17 @@
+﻿{
+    "id":  "dessert-personalization",
+    "name":  "Add dessert personalization",
+    "description":  "Capture personalized messages, decoration preferences and special instructions.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
