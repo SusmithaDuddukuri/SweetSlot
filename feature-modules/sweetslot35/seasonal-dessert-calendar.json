@@ -1,0 +1,17 @@
+﻿{
+    "id":  "seasonal-dessert-calendar",
+    "name":  "Add seasonal dessert calendar",
+    "description":  "Organize seasonal dessert availability and planned menu periods.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
