@@ -1,0 +1,17 @@
+﻿{
+    "id":  "baking-temperature-log",
+    "name":  "Add baking temperature log",
+    "description":  "Record baking temperature observations against production batches.",
+    "application":  "SweetSlot",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "reference",
+                   "name",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
